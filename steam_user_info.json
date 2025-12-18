@@ -1,0 +1,59 @@
+{
+  "basic_info": {
+    "username": "和泉妃爱我的菜",
+    "summary": "我是神经病",
+    "location": "China",
+    "member_since": "August 3, 2020"
+  },
+  "stats": {
+    "badges_count": "5",
+    "games_count": "43",
+    "recent_playtime": "13.8 hours past 2 weeks"
+  },
+  "recent_activity": [
+    {
+      "name": "Counter-Strike 2",
+      "total_playtime": "527 hrs on record",
+      "last_played": "last played on Dec 17",
+      "achievements": "Achievement Progress1 of 1"
+    },
+    {
+      "name": "The Forest",
+      "total_playtime": "4.2 hrs on record",
+      "last_played": "last played on Dec 15",
+      "achievements": "Achievement Progress4 of 45"
+    },
+    {
+      "name": "The Binding of Isaac: Rebirth",
+      "total_playtime": "1.9 hrs on record",
+      "last_played": "last played on Dec 14",
+      "achievements": "Achievement Progress20 of 641"
+    }
+  ],
+  "badges": [
+    {
+      "icon_url": "https://community.fastly.steamstatic.com/public/images/badges/01_community/community02_80.png",
+      "name": "Pillar of Community",
+      "description": "Pillar of Community"
+    },
+    {
+      "icon_url": "https://community.fastly.steamstatic.com/public/images/badges/13_gamecollector/25_80.png?v=4",
+      "name": "Sharp-Eyed Stockpiler",
+      "description": "Sharp-Eyed Stockpiler\n\n43 games owned"
+    },
+    {
+      "icon_url": "https://community.fastly.steamstatic.com/public/images/badges/02_years/steamyears5_80.png",
+      "name": "Years of Service",
+      "description": "Years of Service\n\nMember since August 3, 2020."
+    },
+    {
+      "icon_url": "https://community.fastly.steamstatic.com/public/images/badges/generic/YIR2024_80.png",
+      "name": "Steam Replay 2024",
+      "description": "Steam Replay 2024\n\nAwarded for viewing your 2024 Steam Replay."
+    }
+  ],
+  "games": {
+    "recent_count": 3,
+    "total_count": "43"
+  }
+}

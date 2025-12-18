@@ -1,0 +1,28 @@
+{
+  "crawls": [
+    {
+      "timestamp": "2025-12-18T23:54:17.852428",
+      "url": "https://steamcommunity.com/profiles/76561199079403495",
+      "username": "和泉妃爱我的菜",
+      "tag": "scheduled",
+      "filepath": "user_data\\和泉妃爱我的菜\\和泉妃爱我的菜_20251218_235417_scheduled.json",
+      "status": "Currently Offline"
+    },
+    {
+      "timestamp": "2025-12-19T00:04:29.391367",
+      "url": "https://steamcommunity.com/profiles/76561199079403495",
+      "username": "和泉妃爱我的菜",
+      "tag": "api_crawl",
+      "filepath": "user_data\\和泉妃爱我的菜\\和泉妃爱我的菜_20251219_000429_api.json",
+      "status": "Currently Offline"
+    },
+    {
+      "timestamp": "2025-12-19T00:07:39.657022",
+      "url": "https://steamcommunity.com/profiles/76561199079403495",
+      "username": "和泉妃爱我的菜",
+      "tag": "api_crawl",
+      "filepath": "user_data\\和泉妃爱我的菜\\和泉妃爱我的菜_20251219_000739_api.json",
+      "status": "Currently Offline"
+    }
+  ]
+}
